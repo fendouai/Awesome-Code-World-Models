@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-78-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-79-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.11] 🔥 New: [Code2RSI](https://arxiv.org/abs/2611.40749), an agentic framework that builds real-to-sim code worlds for dynamic scenes, deformable objects and robot interaction, repairing each world program from execution feedback and distilling the repairs into reusable harness skills, open-sourced.
 * [2026.11] 🔥 New: [VideoRSI](https://arxiv.org/abs/2611.38151), a code-to-video director that improves itself under an executable 4D verifier, which reads object and camera states from the scene program to filter its own trajectories and gate edits to its harness.
 * [2026.11] 🔥 New: [FrontierVideo](https://arxiv.org/abs/2611.39988), a benchmark of 100 professional video production tasks for coding agents that grades reconstruction by executing the submitted project and checking each object's properties against a reference, open-sourced with code and data.
 * [2026.11] 🔥 New: [VibeVideoAgent](https://arxiv.org/abs/2611.34237), a training-free framework that lets coding agents inspect their video drafts during production through short-lived perception calls and compact grounded findings, improving every tested coding model on all 239 VibeVideoBench tasks.
@@ -163,6 +164,7 @@ Dynamic scenes whose motion and physics are specified as programs.
 
 Agents that iteratively rewrite their own world or environment code from execution or visual feedback. General self-improving agents are covered by the lists in [Related Awesome Lists](#related-awesome-lists).
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models** (Jingyu Hu, Haoxuan Cao, Zeyu Zhang, Mingju Gao, Hao Tang) · [📄 Paper](https://arxiv.org/abs/2611.40749) · [💻 Code](https://github.com/AIGeeksGroup/Code2RSI) · `3D` `Embodied`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation** (Cheng Chen, Yi Tan, Tianrun Chen, Qi Guo, Xinyao Liao, Deyi Ji, Qi Zhu, Lanyun Zhu, Keyu Wen, Zhenshan Tan, Guosheng Lin, Fayao Liu) · [📄 Paper](https://arxiv.org/abs/2611.38151) · `Video`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence** (Hongcheng Gao, Jingjing Zhou, Zelin Zheng, Shijia Ge, Jay Zhu, Yazhe Wang, Jianshu Zeng, Xuan Shangguan, Di Wu, Lingyu He, Zhiqi Jia, Sihang Wu, et al.) · [📄 Paper](https://arxiv.org/abs/2609.35432) · `Agent`
 - ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-7b4fb3?style=flat-square) 🔥 **SimWorld Studio: Automatic Environment Generation with Evolving Coding Agent for Embodied Agent Learning** (Haoqiang Kang, Xiaokang Ye, Yuhan Liu, Siddhant Hitesh Mantri, Lingjun Mao, James Fleming, Drishti Regmi, Lianhui Qin) · [📄 Paper](https://arxiv.org/abs/2605.09423) · `Embodied`
