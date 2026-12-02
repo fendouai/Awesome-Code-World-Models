@@ -3,7 +3,7 @@
 <img src="figures/banner.png" width="100%" alt="Awesome Code World Models: executable programs as worlds">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-79-2f6db5.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-80-2f6db5.svg)](#content)
 [![Last Update](https://img.shields.io/badge/last%20update-Nov%202026-2e8b57.svg)](#)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#-contributing)
 
@@ -21,6 +21,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 ## News
 
+* [2026.12] 🔥 New: [FastCWM](https://arxiv.org/abs/2612.01144), a streaming code world model in which a coding agent emits small state-transition patches over 3D proxies chunk by chunk, so edits take effect in seconds, and the agent learns from physical and visual checks on its own renders.
 * [2026.11] 🔥 New: [Code2RSI](https://arxiv.org/abs/2611.40749), an agentic framework that builds real-to-sim code worlds for dynamic scenes, deformable objects and robot interaction, repairing each world program from execution feedback and distilling the repairs into reusable harness skills, open-sourced.
 * [2026.11] 🔥 New: [VideoRSI](https://arxiv.org/abs/2611.38151), a code-to-video director that improves itself under an executable 4D verifier, which reads object and camera states from the scene program to filter its own trajectories and gate edits to its harness.
 * [2026.11] 🔥 New: [FrontierVideo](https://arxiv.org/abs/2611.39988), a benchmark of 100 professional video production tasks for coding agents that grades reconstruction by executing the submitted project and checking each object's properties against a reference, open-sourced with code and data.
@@ -65,6 +66,7 @@ This project is curated and maintained by [Ping Liu](https://pinglmlcv.github.io
 
 A program or physics simulator evolves the world state, and a video generator renders it.
 
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **FastCWM: Streaming Code World Models That Learn from Their Own Renders** (Hao Wu, Fan Zhang, Yuqi Li, Yizhao Zhao, Yingli Tian, Linsey Pang, Prakhar Mehrotra, Qingsong Wen, Ming-Hsuan Yang) · [📄 Paper](https://arxiv.org/abs/2612.01144) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Coda-DaVinci: Reimagining Video Generation with Code2Video** (Yiyan Ji, Qixun Wang, Yang Shi, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang, Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, et al.) · [📄 Paper](https://arxiv.org/abs/2611.26595) · [💻 Code](https://github.com/FrankYang-17/Coda) · `Agent`
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **Code World Model 2.0: Towards Infinite Controllable Video Generation** (Ruoyu Wang, Hao Zhong, Yanming Yang, Jiahao Tian, Lin Liu, Biao Gong, Guoshan Lu, Yiding Tian, Chunhua Shen, Zhenzhong Lan, Chi Zhang) · [📄 Paper](https://arxiv.org/abs/2611.22925) · [💻 Code](https://github.com/inclusionAI/CodeWorldModel)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) 🔥 **TelePhysica: Agentic Reconstruction of Physically Interactive Scenes** (Ruiqi Shu, Xufeng Zhan, Yuanzhi Liang, Haibin Huang, Chi Zhang, Xuelong Li) · [📄 Paper](https://arxiv.org/abs/2611.18078) · `Agent` `3D`
@@ -200,6 +202,7 @@ Influential work that uses code for rewards, static scenes, layouts, or one-off 
 - ![ICLR 2024](https://img.shields.io/badge/ICLR-2024-7b4fb3?style=flat-square) **LLM-grounded Video Diffusion Models** (Long Lian, Baifeng Shi, Adam Yala, Trevor Darrell, Boyi Li) · [📄 Paper](https://arxiv.org/abs/2309.17444) · [💻 Code](https://github.com/TonyLianLong/LLM-groundedVideoDiffusion)
 - ![CVPR 2025](https://img.shields.io/badge/CVPR-2025-1f6feb?style=flat-square) **The Scene Language: Representing Scenes with Programs, Words, and Embeddings** (Yunzhi Zhang, Zizhang Li, Matt Zhou, Shangzhe Wu, Jiajun Wu) · [📄 Paper](https://arxiv.org/abs/2410.16770) · [💻 Code](https://github.com/zzyunzhi/scene-language)
 - ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **NEWTON: Agentic Planning for Physically Grounded Video Generation** (Yuxiang Feng, Juncheng Wang, Chao Xu, Yijie Qian, Huihan Wang, Wenlong Hou, Yang Liu, Baigui Sun, Yong Liu, Shujun Wang) · [📄 Paper](https://arxiv.org/abs/2605.18396)
+- ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-b31b1b?style=flat-square) **Code-based Image Generation: Benchmarking, Baselines, and Improved Rewards** (Nicole Wang, Zhanhao Liang, Xingjian Leng, Liang Zheng) · [📄 Paper](https://arxiv.org/abs/2612.02434)
 
 ## Related Awesome Lists
 
